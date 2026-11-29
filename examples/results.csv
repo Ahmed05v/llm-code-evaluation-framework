@@ -1,0 +1,18 @@
+problem,candidate,case,status,expected,actual,detail
+merge_intervals,reference,empty,pass,[],[],
+merge_intervals,reference,overlap_and_unsorted,pass,"[[1, 8]]","[[1, 8]]",
+merge_intervals,reference,touching,pass,"[[1, 4]]","[[1, 4]]",
+merge_intervals,reference,separate,pass,"[[1, 2], [3, 4]]","[[1, 2], [3, 4]]",
+merge_intervals,strict_overlap_bug,empty,pass,[],[],
+merge_intervals,strict_overlap_bug,overlap_and_unsorted,pass,"[[1, 8]]","[[1, 8]]",
+merge_intervals,strict_overlap_bug,touching,wrong_answer,"[[1, 4]]","[[1, 3], [3, 4]]",
+merge_intervals,strict_overlap_bug,separate,pass,"[[1, 2], [3, 4]]","[[1, 2], [3, 4]]",
+merge_intervals,missing_colon,,syntax_error,null,null,expected ':'
+longest_equal_run,reference,empty,pass,0,0,
+longest_equal_run,reference,single,pass,1,1,
+longest_equal_run,reference,multiple_runs,pass,3,3,
+longest_equal_run,reference,separated_repeats,pass,1,1,
+longest_equal_run,index_error_on_empty,empty,runtime_error,0,null,IndexError
+longest_equal_run,index_error_on_empty,single,pass,1,1,
+longest_equal_run,index_error_on_empty,multiple_runs,pass,3,3,
+longest_equal_run,index_error_on_empty,separated_repeats,pass,1,1,
